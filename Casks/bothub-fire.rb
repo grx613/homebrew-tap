@@ -5,8 +5,7 @@ cask "bothub-fire" do
   sha256 arm:   "6ecb5cea7e9b6d8f40379d0aabc07a10389bbd378ec98b60c6bc8ed6f1dc088a",
          intel: "edcb740cf50aa7fd8006f208bb8ed4f7eb80396be0a57306b371011e98aa4d9b"
 
-  url "https://github.com/grx613/fire-trading-desktop/releases/download/v#{version}/BotHub-FiRe-#{version}-mac-#{arch}.dmg",
-      verified: "github.com/grx613/fire-trading-desktop/"
+  url "https://github.com/grx613/fire-trading-desktop/releases/download/v#{version}/BotHub-FiRe-#{version}-mac-#{arch}.dmg"
   name "BotHub FiRe"
   desc "FiRe Trading: charts, indicators, drawings and alerts"
   homepage "https://fire.bothub.chat/"
@@ -17,7 +16,7 @@ cask "bothub-fire" do
   end
 
   auto_updates true
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "BotHub FiRe.app"
 
