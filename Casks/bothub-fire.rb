@@ -1,9 +1,9 @@
 cask "bothub-fire" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.1"
-  sha256 arm:   "6ecb5cea7e9b6d8f40379d0aabc07a10389bbd378ec98b60c6bc8ed6f1dc088a",
-         intel: "edcb740cf50aa7fd8006f208bb8ed4f7eb80396be0a57306b371011e98aa4d9b"
+  version "0.1.2"
+  sha256 arm:   "b8a9d986bb30ffe732b234f26027f2eb7c54fd8374f2848d16360f4ed923fada",
+         intel: "76f3cc0610737075464e0efba60c3105e78f21c9ca48411bef3229522fca84ff"
 
   url "https://github.com/grx613/fire-trading-desktop/releases/download/v#{version}/BotHub-FiRe-#{version}-mac-#{arch}.dmg"
   name "BotHub FiRe"
