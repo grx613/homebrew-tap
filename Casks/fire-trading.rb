@@ -1,9 +1,9 @@
 cask "fire-trading" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.4"
-  sha256 arm:   "d81c6acbbe8b4309f91c67111c2754ef32f8f4b7e4176465f8fc8b8fbae807d6",
-         intel: "381a1f0ff8fd0ed841eb455f6aba72b6e0a2ae9accbf3ae52e29dcc0cbe4672f"
+  version "0.1.5"
+  sha256 arm:   "756e14a2fe5e436e53a3e95dbe67737423286dea82c888f078faa12173a0b4fc",
+         intel: "c04b9663f5b650c9319ad1d17bf4ed73e3f414f0910819051a76de0e80a0ca2b"
 
   url "https://github.com/grx613/fire-trading-desktop/releases/download/v#{version}/FiRe-Trading-#{version}-mac-#{arch}.dmg"
   name "FiRe Trading"
